@@ -1,0 +1,10 @@
+{
+  "name": "food-distribution-erp",
+  "version": "1.0.0",
+  "description": "Arabic ERP prototype for a small food distribution agency.",
+  "private": true,
+  "scripts": {
+    "test": "node --check app.js",
+    "start": "node server.js"
+  }
+}
