@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>نظام ERP لوكالة توزيع مواد غذائية</title>
+  <HTA:APPLICATION
+    ID="FoodAgencyERP"
+    APPLICATIONNAME="Food Agency ERP"
+    BORDER="thick"
+    CAPTION="yes"
+    SHOWINTASKBAR="yes"
+    SINGLEINSTANCE="yes"
+    SYSMENU="yes"
+    WINDOWSTATE="maximize"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">ERP</span>
+      <div>
+        <h1>وكالة غذائية</h1>
+        <p>تشغيل متكامل بطريقة SAP</p>
+      </div>
+    </div>
+    <nav aria-label="وحدات النظام">
+      <button class="nav-item active" data-view="dashboard">لوحة التحكم</button>
+      <button class="nav-item" data-view="inventory">المخزون</button>
+      <button class="nav-item" data-view="sales">المبيعات</button>
+      <button class="nav-item" data-view="purchases">المشتريات</button>
+      <button class="nav-item" data-view="partners">عملاء وموردين</button>
+      <button class="nav-item" data-view="finance">الحسابات</button>
+      <button class="nav-item" data-view="reports">التقارير</button>
+    </nav>
+  </aside>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">نظام إدارة موارد المؤسسة</p>
+        <h2 id="view-title">لوحة التحكم</h2>
+      </div>
+      <div class="top-actions">
+        <button id="seed-data" class="secondary">تحميل بيانات تجريبية</button>
+        <button id="reset-data" class="danger">تصفير النظام</button>
+      </div>
+    </header>
+
+    <section id="dashboard" class="view active-view"></section>
+    <section id="inventory" class="view"></section>
+    <section id="sales" class="view"></section>
+    <section id="purchases" class="view"></section>
+    <section id="partners" class="view"></section>
+    <section id="finance" class="view"></section>
+    <section id="reports" class="view"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
